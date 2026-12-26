@@ -1,2 +1,16 @@
 # Hasil build lokal
 out/
+*.exe
+*.dll
+*.o
+*.obj
+*.pdb
+*.img
+
+# Cache IntelliSense VS Code (konfigurasi .vscode/ tetap dilacak)
+.vscode/ipch/
+
+# Metadata OS & file sementara
+.DS_Store
+Thumbs.db
+Desktop.ini
